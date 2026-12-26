@@ -4,7 +4,7 @@
 
 - 产物：`PATRAN船体线型坐标提取工具_v2.8.exe`（约 6.9 MB，Windows GUI 子系统，静态 CRT，仅依赖 kernel32/user32/gdi32/opengl32 等系统 DLL）
 - 图形后端：eframe 0.29 / glow（OpenGL）。系统若只有 Microsoft Basic Display Driver，请装显卡驱动后再运行。
-- 作者：王岩浩（界面页脚、exe 属性里的 Author / CompanyName / LegalCopyright 均写入，构建日期由 `build.rs` 注入）。
+- 知识产权信息写在 exe 资源里（Author / CompanyName / LegalCopyright），构建日期由 `build.rs` 注入。
 - 图标与版本信息：编译时由 `build.rs` + windres 写入 exe 资源（图标 + VERSIONINFO），资源管理器「属性 → 详细信息」可见产品名与版本号。
 
 ## 功能
